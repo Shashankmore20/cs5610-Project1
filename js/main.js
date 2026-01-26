@@ -1,6 +1,8 @@
 // Main JavaScript - ES6 Module
 // Features: Typing Animation, Dark/Light Mode, Scroll Animations
 
+/* global bootstrap */
+
 // Typing Animation
 const typingElement = document.getElementById("typing-text");
 const roles = [
@@ -9,7 +11,7 @@ const roles = [
   "Coffee Enthusiast ☕",
   "React Developer",
   "Lifelong Learner",
-  "Tennis Player 🎾"
+  "Tennis Player 🎾",
 ];
 
 let roleIndex = 0;
@@ -48,13 +50,15 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 
-
 // Dark/Light Mode Toggle
 const themeToggle = document.getElementById("themeToggle");
 const themeIcon = themeToggle ? themeToggle.querySelector("i") : null;
 
 function getPreferredTheme() {
-  if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+  if (
+    window.matchMedia &&
+    window.matchMedia("(prefers-color-scheme: dark)").matches
+  ) {
     return "dark";
   }
   return "light";
@@ -92,11 +96,12 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 if (window.matchMedia) {
-  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
-    applyTheme(e.matches ? "dark" : "light");
-  });
+  window
+    .matchMedia("(prefers-color-scheme: dark)")
+    .addEventListener("change", (e) => {
+      applyTheme(e.matches ? "dark" : "light");
+    });
 }
-
 
 // Scroll-Triggered Animations
 function initScrollAnimations() {
@@ -105,7 +110,7 @@ function initScrollAnimations() {
   const observerOptions = {
     root: null,
     rootMargin: "0px",
-    threshold: 0.1
+    threshold: 0.1,
   };
 
   const observerCallback = (entries, observer) => {
@@ -126,7 +131,6 @@ function initScrollAnimations() {
 
 document.addEventListener("DOMContentLoaded", initScrollAnimations);
 
-
 // Smooth Scroll for Navigation Links
 document.addEventListener("DOMContentLoaded", () => {
   const navLinks = document.querySelectorAll('a[href^="#"]');
@@ -146,7 +150,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
           window.scrollTo({
             top: targetPosition,
-            behavior: "smooth"
+            behavior: "smooth",
           });
 
           const navbarCollapse = document.querySelector(".navbar-collapse");
@@ -162,7 +166,6 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 });
 
-
 // Navbar Background on Scroll
 document.addEventListener("DOMContentLoaded", () => {
   const navbar = document.querySelector(".navbar");
@@ -176,11 +179,9 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 });
 
-
 // Active Navigation Link Highlight
 document.addEventListener("DOMContentLoaded", () => {
   const sections = document.querySelectorAll("section[id]");
-  const navLinks = document.querySelectorAll(".nav-link[href^='#']");
 
   function updateActiveLink() {
     let current = "";
@@ -200,7 +201,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     if (current) {
-      const activeLink = document.querySelector(`.nav-link[href="#${current}"]`);
+      const activeLink = document.querySelector(
+        `.nav-link[href="#${current}"]`,
+      );
       if (activeLink) {
         activeLink.classList.add("active");
       }
