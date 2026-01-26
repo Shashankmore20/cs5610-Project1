@@ -362,7 +362,7 @@ section {
   transition: var(--transition);
 }
 
-.edu-details h4 {
+.edu-details h3 {
   font-size: 1.125rem;
   font-weight: 600;
   color: var(--text-primary);
@@ -397,7 +397,7 @@ section {
   box-shadow: var(--shadow-sm);
 }
 
-.skill-category h4 {
+.skill-category h3 {
   font-size: 1.125rem;
   font-weight: 600;
   color: var(--text-primary);
@@ -407,7 +407,7 @@ section {
   gap: 0.5rem;
 }
 
-.skill-category h4 i {
+.skill-category h3 i {
   color: var(--primary-color);
 }
 
@@ -499,7 +499,7 @@ section {
   border-radius: 40px;
 }
 
-.timeline-header-text h4 {
+.timeline-header-text h3 {
   font-size: 1.25rem;
   font-weight: 600;
   color: var(--text-primary);
@@ -579,7 +579,7 @@ section {
   border-radius: 40px;
 }
 
-.project-card h4 {
+.project-card h3 {
   font-size: 1.25rem;
   font-weight: 600;
   color: var(--text-primary);
