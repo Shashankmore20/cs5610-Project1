@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shashank More - Software Developer Portfolio showcasing projects, skills, and experience">
+  <meta name="author" content="Shashank More">
+  <meta name="keywords" content="Shashank More, Software Developer, Full Stack, React, Java, Portfolio">
+  <link rel="icon" type="image/x-icon" href="assets/favicon-2.png">
+  <link rel="apple-touch-icon" type="image/x-icon" href="assets/favicon-2.png">
+  <link rel="shortcut icon" type="image/x-icon" href="assets/favicon-2.png">
+  <title>Shashank More | Software Developer</title>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">SM</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#experience">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">More About Me</a>
+          </li>
+          <li class="nav-item">
+            <button class="btn theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+              <i class="bi bi-moon-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 hero-content">
+          <p class="greeting fade-in">Hey there! I'm</p>
+          <h1 class="name fade-in">Shashank More</h1>
+          <h2 class="role">
+            <span id="typing-text"></span><span class="cursor">|</span>
+          </h2>
+          <p class="tagline fade-in">I love turning ideas into real products. Whether it's a sleek web app or a complex backend system, I enjoy the whole journey from concept to deployment.</p>
+          <div class="hero-buttons fade-in">
+            <a href="#projects" class="btn btn-primary btn-lg">View My Work</a>
+            <a href="assets/Shashank_More_Resume.pdf" class="btn btn-outline-primary btn-lg" href="http://shashankmore20.github.io/Shashank_More_Resume.pdf">Download Resume</a>
+          </div>
+          <div class="social-links fade-in">
+            <a href="http://linkedin.com/in/shashank-more-254028119" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://github.com/Shashankmore20" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+            <a href="mailto:more.shas@northeastern.edu" aria-label="Email">
+              <i class="bi bi-envelope-fill"></i>
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-6 hero-image fade-in">
+          <img src="assets/photo.jpeg" alt="Shashank More - Software Developer" class="profile-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2 class="section-title scroll-animate">About Me</h2>
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <div class="about-content scroll-animate">
+            <p>
+              I'm currently pursuing my Master's in Computer Science at <strong>Northeastern University</strong>, 
+              and honestly, I couldn't be more excited about where this journey is taking me. I've had the chance 
+              to work on some really cool projects — from building a legal-tech platform in Italy to creating 
+              logistics apps that actually made people's jobs easier.
+            </p>
+            <p>
+              Right now, I'm a <strong>Teaching Assistant</strong> for a software engineering course, which means 
+              I get to help students figure out React, testing, and all that fun stuff. It's rewarding to see 
+              those "aha!" moments when something finally clicks.
+            </p>
+            <p>
+              Outside of tech? I'm probably on a tennis court, deep into a chess puzzle, trying a new recipe 
+              (with varying degrees of success), or planning my next travel adventure. Life's too short to 
+              just stare at code all day, right?
+            </p>
+          </div>
+          <div class="education-cards scroll-animate">
+            <div class="edu-card">
+              <div class="edu-logo"> <img src="assets/Nu_logo.png" alt="Northeastern University Logo"> </div>
+              <div class="edu-details">
+                <h4><a style="color: #96263c" href="https://www.northeastern.edu/">Northeastern University</a></h4>
+                <p style="padding-top: 7px;"><strong>Master of Science in Computer Science</strong></p>
+                <span class="edu-date">Expected May 2027</span>
+              </div>
+            </div>
+            <div class="edu-card">
+               <div class="edu-logo"> <img src="assets/bhavans.webp" alt="Bhavans Logo"></div>
+              <div class="edu-details">
+                <h4><a style="color: #4748af" href="https://bhavansvc.ac.in/">Bhavan's Vivekananda College</a></h4>
+                <p style="padding-top: 7px;"><strong>Bachelor's in Computer Applications</strong></p>
+                <span class="edu-date">May 2023</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section">
+    <div class="container">
+      <h2 class="section-title scroll-animate">Skills</h2>
+      <div class="row">
+        <div class="col-lg-10 mx-auto">
+          <div class="skills-grid scroll-animate">
+            <div class="skill-category">
+              <h4><i class="bi bi-code-slash"></i> Languages</h4>
+              <div class="skill-tags">
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">Kotlin</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">TypeScript</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">Go</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h4><i class="bi bi-layers"></i> Frameworks & Databases</h4>
+              <div class="skill-tags">
+                <span class="skill-tag">Spring Boot</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">Express.js</span>
+                <span class="skill-tag">React.js</span>
+                <span class="skill-tag">Next.js</span>
+                <span class="skill-tag">JUnit</span>
+                <span class="skill-tag">MySQL</span>
+                <span class="skill-tag">MongoDB</span>
+                <span class="skill-tag">Oracle DB</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h4><i class="bi bi-gear"></i> Technologies</h4>
+              <div class="skill-tags">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">REST APIs</span>
+                <span class="skill-tag">Docker</span>
+                <span class="skill-tag">Kubernetes</span>
+                <span class="skill-tag">Jenkins</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h4><i class="bi bi-cloud"></i> Cloud & Tools</h4>
+              <div class="skill-tags">
+                <span class="skill-tag">AWS</span>
+                <span class="skill-tag">Microsoft Azure</span>
+                <span class="skill-tag">Figma</span>
+                <span class="skill-tag">Postman</span>
+                <span class="skill-tag">Jira</span>
+                <span class="skill-tag">Git</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="experience-section">
+    <div class="container">
+      <h2 class="section-title scroll-animate">Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item scroll-animate">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+                <div class ="company-logo">
+                  <img src="assets/khoury.png" alt="Khoury College Logo">
+                </div>
+                <div class="timeline-header-text">
+              <h4>Graduate Teaching Assistant</h4>
+              <span class="company"><a href="https://khoury.northeastern.edu">Khoury College of Computer Science, Northeastern University</a></span>
+              <span class="date">Aug 2025 – Present</span>
+            </div>
+            </div>
+            <ul>
+                <li> Guided students through Fundamentals of Software Engineering, React, and React Hooks during labs and office hours, supporting 50+ students weekly with hands-on technical help. </li>
+                <li> Mentored 35+ students on implementing MVC-based architecture, unit testing with Jest, usability testing with cypress and using mocks to improve code reliability. </li>
+                <li> Reviewed full-stack projects built with React, Node.js and MongoDB, evaluating code quality, modularity, and test coverage. </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item scroll-animate">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+                <div class ="company-logo">
+                  <img src="assets/Nu_logo.png" alt="Office of Global Services Logo">
+                </div>
+                <div class="timeline-header-text">
+              <h4>Global Student Mentor</h4>
+              <span class="company"><a href="https://international.northeastern.edu/ogs/">Office of Global Services, Northeastern University</a></span>
+              <span class="date">Aug 2025 – Present</span>
+            </div>
+            </div>
+            <ul>
+                <li> Guided more than 25 incoming international graduate students each semester, providing personalized support, cultural orientation, and regular check-ins to ease their transition to Northeastern and U.S. campus life. </li>
+                <li> Organized and led monthly small-group meetings and in-person events, fostering community building and engagement among mentees. </li>
+                <li> Collaborated with the Office of Global Services on special projects, including event coordination, newsletter contributions, and social media initiatives to enhance student outreach. </li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="timeline-item scroll-animate">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div class="company-logo">
+                <img src="assets/ai4lex.png" alt="AI4LEX Logo"> 
+              </div>
+              <div class="timeline-header-text">
+                <h4>Senior Full-Stack Developer</h4>
+                <span class="company"><a href="https://ai4lex.com">AI4LEX</a></span>
+                <span class="date">Jan 2023 – Jul 2024</span>
+            </div>
+            </div>
+              <ul>
+                <li> Engineered the end-to-end development process for an innovative legal-tech platform. </li>
+                <li> Crafted a seamless Next.js based user interface featuring intuitive design and accessibility, resulting in a 40% decrease in time spent training new legal professionals on platform usage. Tested and ensured smooth functionality across the entire application. </li>
+                <li> Implemented robust APIs and back-end logic with Go, significantly improving efficiency for lawyers by reducing case file management time by 50%. Leveraged Docker to containerize applications for seamless deployment and consistency across development, testing, and production environments. </li>
+                <li> Utilized Jira for Agile project management, tracking tasks, and enhancing project delivery effectiveness while improving user experience. </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item scroll-animate">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+                <div class ="company-logo">
+                  <img src="assets/apptmyz.jpeg" alt="Apptmyz Logo">
+                </div>
+                <div class="timeline-header-text">
+              <h4>Software Developer</h4>
+              <span class="company"><a href="https://apptmyz.com">Apptmyz Technologies Pvt. Ltd.</a></span>
+              <span class="date">Dec 2022 – Mar 2023</span>
+            </div>
+            </div>
+            <ul>
+                <li> Developed bug-free Android and iOS applications using Android Studio and Xcode, tailored for a B2B logistics business, ensuring optimal functionality and user satisfaction. </li>
+                <li> Designed modern and intuitive UI with Figma and enabled real-time package tracking streamlining operations and boosting efficiency. </li>
+                <li> Implemented a unique tracking code system to eliminate manual errors, improving package identification accuracy by 40%. </li>
+                <li> Led QA efforts through debugging and performance tuning, shipping periodic updates based on user feedback, ensuring app stability and growth. </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item scroll-animate">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+                <div class ="company-logo">
+                  <img src="assets/deloitte.png" alt="Deloitte USI Logo">
+                </div>
+                <div class="timeline-header-text">
+              <h4>Technical Analyst (Part-Time)</h4>
+              <span class="company"><a href="https://deloitte.com">Deloitte USI</a></span>
+              <span class="date">Dec 2021 – Jul 2022</span>
+            </div>
+            </div>
+            <ul>
+                <li> Provided technical support to Deloitte US and India employees, resolving issues on both Mac and Windows systems with a 100% satisfaction rate, ensuring minimal downtime and enhanced user productivity. </li>
+                <li> Streamlined IT support operations by efficiently managing and resolving tickets using ServiceNow, maintaining accurate records and adhering to SLA timelines to deliver exceptional service quality. </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section">
+    <div class="container">
+      <h2 class="section-title scroll-animate">Projects</h2>
+      <div class="row">
+        <div class="col-lg-4 col-md-6 mb-4 scroll-animate">
+          <div class="project-card">
+            <div class="project-logo"> <img src="assets/ums.png" alt="University Managemnet Logo"></div>
+            <h4>ByteOverflow</h4>
+            <p>Think StackOverflow, but I built it! A Q&A platform with real-time messaging that handles 500+ users. Cut response times by 60% through some clever optimization.</p>
+            <div class="project-tech">
+              <span>React.js</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+              <span>TypeScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Shashankmore20/" class="btn btn-sm btn-outline-primary"><i class="bi bi-github"></i> Code</a>
+              <a href="https://www.figma.com/" class="btn btn-sm btn-primary"><i class="bi bi-box-arrow-up-right"></i> Design</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4 scroll-animate">
+          <div class="project-card">
+            <div class="project-logo"> <img src="assets/CalendarApp.jpeg" alt="Calendar App Logo"></div>
+            <h4>Calendar App</h4>
+            <p>A calendar that works on any platform with both a nice GUI and a terminal interface (for the keyboard warriors out there). Clean MVC architecture that I'm quite proud of.</p>
+            <div class="project-tech">
+              <span>Java</span>
+              <span>Swing</span>
+              <span>JUnit</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Shashankmore20/CalendarApp" class="btn btn-sm btn-outline-primary"><i class="bi bi-github"></i> Code</a>
+              <a href="https://www.figma.com/design/zThDnnImxLeNJpLqKmWSoU/SalesSync-Mangement-System?node-id=0-1&t=rtS3mIcldIGmqVI8-1"class="btn btn-sm btn-primary"><i class="bi bi-box-arrow-up-right"></i> Design</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4 scroll-animate">
+          <div class="project-card">
+            <div class="project-logo"> <img src="assets/ums.png" alt="University Managemnet Logo"></div>
+            <h4>University Management System</h4>
+            <p>An all-in-one platform for 1,000+ students and professors to handle attendance, courses, and resources. Runs with 99% uptime — because nobody likes downtime during finals week.</p>
+            <div class="project-tech">
+              <span>React.js</span>
+              <span>Node.js</span>
+              <span>MySQL</span>
+              <span>Android</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/shashankmore20" class="btn btn-sm btn-outline-primary"><i class="bi bi-github"></i> Code</a>
+              <a href="https://github.com/shashankmore20" class="btn btn-sm btn-primary"><i class="bi bi-box-arrow-up-right"></i> Design</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2 class="section-title scroll-animate">Get In Touch</h2>
+      <div class="row">
+        <div class="col-lg-8 mx-auto text-center scroll-animate">
+            <div><br></div>
+          <p class="contact-text">
+            I'm always up for a good conversation — whether it's about a potential project, 
+            a job opportunity, or just geeking out about tech. Drop me a line!
+          </p>
+          <div><br></div>
+
+          <div class="contact-cards">
+            <a href="mailto:more.shas@northeastern.edu" class="contact-card">
+              <i class="bi bi-envelope-fill"></i>
+              <span>more.shas@northeastern.edu</span>
+            </a>
+            <a href="https://linkedin.com/in/shashank-more-254028119/" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <i class="bi bi-linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/Shashankmore20" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <i class="bi bi-github"></i>
+              <span>GitHub</span>
+            </a>
+          </div>
+          <p class="location scroll-animate">
+            <i class="bi bi-geo-alt-fill"></i> Boston, MA
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container text-center">
+      <p>&copy; 2025 Shashank More. All rights reserved.</p>
+      <p>
+        <a href="about.html">About Me</a> | 
+        <a href="ai-page.html">AI Generated Page</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
