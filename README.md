@@ -38,13 +38,13 @@ Key features:
 
 ## Presentation Link
 
-[Google Slides Presentation](https://docs.google.com/presentation/d/YOUR_PRESENTATION_ID/edit?usp=sharing)
+[Google Slides Presentation](https://docs.google.com/presentation/d/1VKOHwEhZekY_94YbwExQX1mfpZUBmVfR6WHe5_BWokw/edit?usp=sharing)
 
 ---
 
 ## Video Demonstration
 
-[Watch Video Demo](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+[Watch Video Demo](https://drive.google.com/file/d/1fYsQ6iluNEAkF4WSxziMIWUMgx-hKhTD/view?usp=sharing)
 
 ---
 
@@ -113,7 +113,7 @@ Key features:
 | README (author, class, objective, screenshot, build)              | ✔ (this file)                                                                                        |
 | package.json with Dependencies                                    | [package.json](./package.json)                                                                       |
 | MIT License                                                       | [LICENSE](./LICENSE)                                                                                 |
-| Short Narrated Video                                              | [Watch Here](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)                                          |
+| Short Narrated Video                                              | [Watch Here](https://drive.google.com/file/d/1fYsQ6iluNEAkF4WSxziMIWUMgx-hKhTD/view?usp=sharing)     |
 | Google Form Submission                                            | ✔ (Thumbnail + links verified)                                                                       |
 | GenAI Usage Disclosure                                            | See section below                                                                                    |
 
