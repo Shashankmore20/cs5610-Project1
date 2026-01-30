@@ -17,6 +17,7 @@
   --transition: all 0.3s ease;
 }
 
+/* Not an issue really but both of these are listed as the dark theme */
 /* Dark Theme */
 [data-theme="dark"] {
   --primary-color: #3b82f6;

@@ -126,6 +126,7 @@
   padding: 1.5rem;
 }
 
+/* These should get updated to h3s due to the w3c error */
 .hobby-content h4 {
   font-size: 1.25rem;
   font-weight: 600;
