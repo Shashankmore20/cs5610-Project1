@@ -55,6 +55,9 @@ const themeToggle = document.getElementById("themeToggle");
 const themeIcon = themeToggle ? themeToggle.querySelector("i") : null;
 
 function getPreferredTheme() {
+  // Can save user theme choice so refreshes dont reset it
+  // const saved = localStorage.getItem('theme');
+  // if (saved) return saved;
   if (
     window.matchMedia &&
     window.matchMedia("(prefers-color-scheme: dark)").matches
@@ -65,6 +68,8 @@ function getPreferredTheme() {
 }
 
 function applyTheme(theme) {
+  // Can save user theme choice so refreshes dont reset it
+  // localStorage.setItem('theme', theme)
   if (theme === "dark") {
     document.documentElement.setAttribute("data-theme", "dark");
     if (themeIcon) {
